@@ -1,41 +1,34 @@
-# 👋 Hi, I’m Shawn Dunn
+# Hi, I'm Shawn Dunn
 
-I’m an **IT-focused technician** transitioning from precision manufacturing into information technology.  
-Currently pursuing my **Associate Degree in Computer Science & Web Development** at WCTC, I’m building hands-on skills in:
+**R&D Specialist | Software Development Student | Game & Simulation Systems**
 
-- 🖥️ **Hardware**: PC building, imaging, system configuration, troubleshooting  
-- 💻 **Programming**: Python, C#, Java, JavaScript, SQL, Web Development  
-- 📦 **Systems**: Windows 10/11, Office Suite, Git/GitHub, networking fundamentals  
+I'm a Milwaukee-based developer in training with a professional background in precision manufacturing, connected hardware, technical troubleshooting, and research and development. My interests center on game systems, simulated worlds, autonomous NPC behavior, and developer tooling.
 
----
+## Featured projects
 
-## 🔧 Featured Projects
+- **LucentForge — Lucent Forge Creations:** Independent simulation project exploring emergent behavior, environmental interactions, and modular game mechanics. I define requirements and design direction and prototype with AI coding agents. (Private development repository.)
+- **[TheForgeApp](https://github.com/Sdunn235/TheForgeApp):** RPG content and developer tooling using Vue and reusable components.
+- **[TheForge](https://github.com/Sdunn235/TheForge):** Academic C# RPG project exploring inventory, combat, object-oriented design, and database persistence.
+- **Caelum:** Private workflow project for cross-assistant context, session records, and repeatable AI-assisted development.
+- **[Python projects](https://github.com/Sdunn235/Personal_Python_Projects):** Game mechanics and programming experiments, including Pygame tower defense.
 
-- **Python Tower Defense Game**  
-  Built with Pygame, featuring modular enemy behavior, projectile logic, and UI elements.  
-  *Skills:* Python, game logic, debugging, version control  
+## Learning and development
 
-- **PC Build & Configuration**  
-  Assembled a custom Windows 11 workstation for development and coursework. Installed drivers, optimized performance, configured networking.  
-  *Skills:* Hardware setup, OS deployment, troubleshooting  
+- Coursework and projects: Python, C#, Java, JavaScript, SQL, HTML/CSS
+- Tools and concepts: Git, .NET, EF Core, Vue, Pygame, Unreal Engine, modular design, REST APIs
+- AI-assisted workflows: Claude, ChatGPT, IDE agents, requirements, iterative prototyping and documentation
 
-- **Coursework Labs**  
-  Collection of smaller scripts and projects from my IT studies: automation, system support practice, and coding exercises.  
+I use AI extensively as a development and learning partner while continuing to strengthen independent coding, debugging, and code comprehension.
 
----
+## Education
 
-## 🌱 Currently Learning
-- C#, Java, JavaScript  
-- Web Development & SQL  
-- IT troubleshooting and system administration  
+**Waukesha County Technical College** — AAS, IT – Web and Software Developer (expected Spring 2027)  
+Program GPA: 3.80 | Dean's List | Phi Theta Kappa Honor Society member
 
----
+**University of Wisconsin–Milwaukee** — Accepted for Fall 2027; planned computer science studies.
 
-## 📫 Connect with Me
-- 📍 All Over the USA  
-- ✉️ Email: **can ask**  
- 
+## Career interests
 
----
+I'm interested in junior and internship opportunities in game development, simulation, and developer tooling, especially teams that encourage responsible AI-assisted engineering, mentorship, and continuous learning.
 
-> *“Technology has always been my passion—now I’m turning that passion into my career. I thrive at the intersection of hands-on problem solving, learning new skills, and helping people succeed with technology.”*
+Based in Milwaukee, Wisconsin.
